@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="The 3 mod 4 team stays ahead, and theory predicts by how much">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="The 3 mod 4 team usually leads, and theory predicts by how much">
 <style>
 svg{--bg:#ffffff;--ink:#191919;--muted:#666666;--grid:#e6e6e6;--zero:#999999;--s1:#257de0}
 @media (prefers-color-scheme:dark){svg{--bg:#191919;--ink:#efefef;--muted:#9c9c9c;--grid:#333333;--zero:#777777;--s1:#338ced}}
@@ -8,7 +8,7 @@ svg{--bg:#ffffff;--ink:#191919;--muted:#666666;--grid:#e6e6e6;--zero:#999999;--s
 .line{fill:none;stroke:var(--s1);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 </style>
 <rect class="bg" width="800" height="380" rx="8"/>
-<text class="title" x="20" y="30">The 3 mod 4 team stays ahead, and theory predicts by how much</text>
+<text class="title" x="20" y="30">The 3 mod 4 team usually leads, and theory predicts by how much</text>
 <text x="20" y="52">Lead of 3 mod 4 over 1 mod 4, times log(x)/√x. Theory predicts a long-run average of 1.</text>
 <line class="grid" x1="60" x2="776" y1="328.0" y2="328.0"/>
 <text x="50" y="332.0" text-anchor="end">-1</text>

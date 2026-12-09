@@ -41,8 +41,7 @@ def chart(path, title, subtitle, points, xticks, yticks, xlabel, xmap=float, not
     if note:
         x, y, label = note
         s.append(f'<text class="note" x="{X(x):.1f}" y="{Y(y):.1f}" text-anchor="middle">{label}</text>')
-    path.write_text("\n".join(s) + "\n</svg>\n", encoding="utf-8", newline="
-")
+    path.write_text("\n".join(s) + "\n</svg>\n", encoding="utf-8", newline="\n")
 
 
 def main(limit):
